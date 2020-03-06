@@ -9,15 +9,15 @@
 Install Jupyter on the cluster (via conda, by creating a custom environment)
 
 ```
-conda create -n jupyter jupyter
-source activate jupyter
+med0xxx:~$ conda create -n jupyter jupyter
+med0xxx:~$ source activate jupyter
 ```
 
 (Install Jupyter language kernel as needed, see the kernel list below)
 
 Now you can start the Jupyter server session (you may want to do this in a ```screen``` & ```qrsh``` session)
 ```
-jupyter notebook --no-browser
+med0xxx:~$ jupyter notebook --no-browser
 ```
 
 By default, Jupyter will create an access token (a link) to protect your notebook against unauthorized access which you have to save and enter in the accessing browser. You can change this to password base authorization via `jupyter notebook password`. If you are running multiple server on one or more nodes, one can separate them by changing the port number by adding `--port=$PORT`
@@ -50,7 +50,7 @@ See whether this works via i.e. `ssh med0110`
 Now you setup a tunnel
 
 ```
-ssh -N -f -L 127.0.0.1:8888:localhost:${PORT} med0${NODE}
+workstation:~$ ssh -N -f -L 127.0.0.1:8888:localhost:${PORT} med0${NODE}
 ```
 
 with the port of your server (usually `8888`) and the cluster node `qrsh` has send you to.
@@ -66,7 +66,7 @@ There are two independent steps in ending a session:
 - Identify the running SSH process
 
 ```
-ps aux | grep "$PORT"
+med0xxx:~$ ps aux | grep "$PORT"
 ```
 
 This will give you something like this:
@@ -81,7 +81,7 @@ from which you need the process ID (here `54`)
  - Terminate it the process
 
 ```
-kill -9 $PID
+med0213:~$ kill -9 $PID
 ```
 
 **Shutdown the Jupyter server**
