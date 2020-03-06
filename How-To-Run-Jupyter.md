@@ -8,7 +8,7 @@
 
 Install Jupyter on the cluster (via conda, by creating a custom environment)
 
-```
+```bash
 med0xxx:~$ conda create -n jupyter jupyter
 med0xxx:~$ source activate jupyter
 ```
@@ -16,7 +16,7 @@ med0xxx:~$ source activate jupyter
 (Install Jupyter language kernel as needed, see the kernel list below)
 
 Now you can start the Jupyter server session (you may want to do this in a ```screen``` & ```qrsh``` session)
-```
+```bash
 med0xxx:~$ jupyter notebook --no-browser
 ```
 
@@ -49,7 +49,7 @@ See whether this works via i.e. `ssh med0110`
 
 Now you setup a tunnel
 
-```
+```bash
 workstation:~$ ssh -N -f -L 127.0.0.1:8888:localhost:${PORT} med0${NODE}
 ```
 
@@ -65,7 +65,7 @@ There are two independent steps in ending a session:
 
 - Identify the running SSH process
 
-```
+```bash
 med0xxx:~$ ps aux | grep "$PORT"
 ```
 
@@ -80,7 +80,7 @@ from which you need the process ID (here `54`)
 
  - Terminate it the process
 
-```
+```bash
 med0213:~$ kill -9 $PID
 ```
 
