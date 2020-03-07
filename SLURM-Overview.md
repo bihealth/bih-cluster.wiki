@@ -1,6 +1,8 @@
 The BIH cluster is currently moving to use [https://slurm.schedmd.com/](Slurm) instead of SGE for scheduling over the next three months.
 The main reason is the much better resource management support in Slurm (in particular for GPUs).
 
+⚠️ Slurm is currently in testing stage only. We are working on improving the documentation. You are very welcome to contribute! ⚠️ 
+
 The migration plan is as follows:
 
 - **March 7, 2020 (test stage)**:
