@@ -85,6 +85,8 @@ We then recommend you continue with these tutorials:
 
 **Slurm will be the cluster scheduler of the future.**
 
+⚠️ Slurm is currently in testing stage only. We are working on improving the documentation. You are very welcome to contribute! ⚠️ 
+
 * Slurm
   * [Slurm Overview](Slurm-Overview)
   * [Slurm Quickstart](Slurm-Quickstart)
