@@ -23,7 +23,7 @@ The following table shows SGE commands and their corresponding Slurm equivalents
 | `redirectd stdout` | `-o file` | `-o file` |
 | `redirect stderr` | `-e file` | `-e file` |
 | `combine stdout/stderr` | `-j yes` | `-o without -e` |
-| `copy environment` | `-V` | `--export=ALL/NONE/variables` |
+| `copy environment` | `-V` | `--export=ALL\|NONE\|variables` |
 | `email notification` | `-m abe` | `--mail-type=events` |
 | `send email to` | `-M email` | `--mail-user=email` |
 | `job name` | `-N name` | `--job-name=name` |
@@ -33,5 +33,5 @@ The following table shows SGE commands and their corresponding Slurm equivalents
 | `allocate memory` | `-l h_vmem=size` | `--mem=mem` OR `--mem-per-cpu=mem` |
 | `wait for job` | `-hold_jid jid` | `--depend state:job` |
 | `run in queues` | `-P project` | `--wckey=project` |
-| `select target host` | `-l hostname=host1|host1` | `--nodelist=nodes` AND/OR `--exclude` |
+| `select target host` | `-l hostname=host1\|host1` | `--nodelist=nodes` AND/OR `--exclude` |
 | `allocate GPU` | `-l gpu=1` | `--gres=gpu:tesla:count` |
