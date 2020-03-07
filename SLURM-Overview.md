@@ -1,11 +1,4 @@
-```bash
-med-login1:~$ srun -pty bash
-med0740:~$ echo "Hello World"
-med0740:~$ exit
-med-login1:~$
-```
-
-The BIH hpc4research cluster is currently moving to use [https://slurm.schedmd.com/](Slurm) instead of SGE for scheduling over the next three months.
+The BIH cluster is currently moving to use [https://slurm.schedmd.com/](Slurm) instead of SGE for scheduling over the next three months.
 The main reason is the much better resource management support in Slurm (in particular for GPUs).
 
 The migration plan is as follows:
@@ -27,6 +20,20 @@ The migration plan is as follows:
 - [Quickstart](Slurm-Quickstart)
 - [Rosetta Stone (SGE vs. Slurm)](Slurm-Rosetta-Stone)
 - [Cheat Sheet](Slurm-Cheat-Sheet)
+
+*Interactive Session and Batch Submission*
+
+```bash
+med-login1:~$ srun --pty bash
+med0740:~$ echo "Hello World"
+med0740:~$ exit
+
+med-login1:~$ sbatch script.sh
+Submitted batch job 2
+med-login1:~$ squeue
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+                27     debug script.s holtgrem  R       0:06      1 med0703
+```
 
 More documentation is available on the Slurm website:
 
