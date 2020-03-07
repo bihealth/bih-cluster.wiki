@@ -1,3 +1,5 @@
+⚠️ Slurm is currently in testing stage only. We are working on improving the documentation. You are very welcome to contribute! ⚠️ 
+
 **Create an interactive bash session** (`srun` will run bash in real-time, `-pty` makes `stdout` and `stderr` to your current session).
 
 ```bash
