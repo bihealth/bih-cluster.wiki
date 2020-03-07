@@ -1,7 +1,7 @@
 **Create an interactive bash session** (`srun` will run bash in real-time, `-pty` makes `stdout` and `stderr` to your current session).
 
 ```bash
-med-login1:~$ srun -pty bash
+med-login1:~$ srun --pty bash
 med0740:~$ echo "Hello World"
 med0740:~$ exit
 med-login1:~$
