@@ -295,26 +295,12 @@ As conda installations are big and contain many files, they should go into your 
 
 ## I have problems connecting to the GPU node! What's wrong?
 
-Also comes in the flavour **'Your "qrsh" request could not be scheduled, try again later. Help!**.
-
 Please check whether there might be other jobs waiting in front of you!
 
 ```
-#  qstat -q gpu.q -u '*'
-job-ID  prior   name       user         state submit/start at     queue                          slots ja-task-ID
------------------------------------------------------------------------------------------------------------------
-3106636 0.50000 snakejob.t schubacm_c   r     07/09/2019 01:52:26 gpu.q@med0405                      1       
-7772511 0.00000 cleftdyn_r wneuber_m    qw    06/04/2019 12:55:01                                   16       
-7772513 0.00000 cleftdyn_r wneuber_m    qw    06/04/2019 12:56:30                                   32       
-3106637 0.00000 snakejob.t schubacm_c   qw    07/08/2019 13:12:15                                    1       
-3106638 0.00000 snakejob.t schubacm_c   qw    07/08/2019 13:12:15                                    1       
-3106639 0.00000 snakejob.t schubacm_c   qw    07/08/2019 13:19:54                                    1       
-```
-
-To make an interactive job wait until it can start, you can use
-
-```
-# qsub -now no
+med-login1:~$ squeue | egrep -iw 'JOBID|gpu'
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+                33       gpu     bash holtgrem  R       2:26      1 med0301
 ```
 
 ## How can I access graphical user interfaces (such as for Matlab) on the cluster?
