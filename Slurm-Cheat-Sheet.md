@@ -1,4 +1,6 @@
-This article contains assorted Slurm commands and Bash snippets that should be helpful.
+⚠️ Slurm is currently in testing stage only. We are working on improving the documentation. You are very welcome to contribute! ⚠️ 
+
+This page contains assorted Slurm commands and Bash snippets that should be helpful.
 
 **`man` pages!**
 
@@ -7,6 +9,24 @@ $ man sinfo
 $ man scontrol
 $ man squeue
 # etc...
+```
+
+interactive sessions
+
+```bash
+med-login1:~$ srun --pty bash
+med0740:~$ echo "Hello World"
+med0740:~$ exit
+```
+
+batch submission
+
+```bash
+med-login1:~$ sbatch script.sh
+Submitted batch job 2
+med-login1:~$ squeue
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+                27     debug script.s holtgrem  R       0:06      1 med0703
 ```
 
 **listing nodes**
