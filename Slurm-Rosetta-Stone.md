@@ -23,7 +23,7 @@ The following table shows SGE commands and their corresponding Slurm equivalents
 | `redirectd stdout` | `-o file` | `-o file` |
 | `redirect stderr` | `-e file` | `-e file` |
 | `combine stdout/stderr` | `-j yes` | `-o without -e` |
-| `copy environment` | `-V` | `--export=ALL\|NONE\|variables` |
+| `copy environment` | `-V` | `--export=ALL/NONE/variables` |
 | `email notification` | `-m abe` | `--mail-type=events` |
 | `send email to` | `-M email` | `--mail-user=email` |
 | `job name` | `-N name` | `--job-name=name` |
