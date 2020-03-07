@@ -83,6 +83,14 @@ We then recommend you continue with these tutorials:
 * [Control Job Script Submitting](Manual-Job-Management-Control-Job-Script-Submission)
 * [Working Interactively](Manual-Job-Management-Working-Interactively)
 
+**Slurm will be the cluster scheduler of the future.**
+
+* Slurm
+  * [Slurm Overview](Slurm-Overview)
+  * [Slurm Quickstart](Slurm-Quickstart)
+  * [Slurm Rosetta Stone (Slurm vs. SGE)](Slurm-Rosetta-Stone)
+  * [Slurm Cheat Sheet](Slurm-Cheat-Sheet)
+
 ### Software Management
 
 * [Administration-Provided Software](Manual-Software-Management-Administration-Provided-Software)
