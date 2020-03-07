@@ -1,6 +1,8 @@
 - :construction: TODO: Describe GPU queues
 - :construction: TODO: Describe MPI queues
 
+**NOTE: this needs updating for the Slurm scheduler**
+
 # Cluster Queues
 
 To understand the concept of the cluster and its queues, it is crucial to read the following paragraph.

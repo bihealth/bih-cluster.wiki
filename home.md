@@ -1,11 +1,14 @@
 # BIH Cluster Wiki
 
 This is the BIH Cluster Wiki documenting the usage of the BIH cluster.
-This wiki is created and maintained by [**CUBI**, the Core Unit Bioinformatics of the BIH](https://cubi.bihealth.org), who also maintain the central software installation on the BIH cluster (contributions to both are very welcome).
+This wiki is created and maintained by [**CUBI**, the Core Unit Bioinformatics of the BIH](https://cubi.bihealth.org), who also maintain the bioinformatics data collection `cubit` on the BIH cluster (contributions to both are very welcome).
 
 > :bulb: You can directly go here through [cluster-wiki.bihealth.org](http://cluster-wiki.bihealth.org)
 
+**Usage Acknowledgement**
+
 - Acknowledge usage of the cluster in your manuscript as *"Computation has been performed on the HPC for Research cluster of the Berlin Institute of Health"*.
+- Please add your publications using the cluster to [Miscellaneous-Publication-List](this list).
 
 ## :wrench: Maintenance
 

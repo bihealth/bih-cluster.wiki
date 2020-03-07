@@ -2,11 +2,28 @@ This page documents the current and known upcoming maintenance windows.
 
 # Next Maintenance Window
 
-The next maintenance window will be on
-
-- `April 20, 2020 8am-6pm` **Central Network Maintenance, we need to shutdown the cluster and all connections to it.**
+There currently is no maintenance planned.
 
 # Pending Changes
+
+## Slurm Migration
+
+We will switch to the [Slurm](https://slurm.schedmd.com/) workload scheduler (from the legacy SGE).
+The main reason is that Slurm allows for better scheduling of GPUs (and has loads of improvements over SGE), but the syntax is a bit different.
+Currently, our documentation is in an transient state.
+We are currently extending our [Slurm-specific documentation](Slurm-Overview).
+
+- **March 7, 2020 (test stage)**:
+  Slurm will provide 16 CPU and 3 GPU nodes (with 4 Tesla V100 each), and two high memory nodes, the remaining nodes are available in SGE.
+  We ask users to look into scheduling with Slurm.
+- **March 31, 2020 (intermediate stage)**:
+  Half of the nodes will be migrated to the Slurm cluster (~100), all high memory and GPU nodes will be moved to Slurm.
+  New users are advised to use not learn SGE any more but directly use Slurm.
+  Support for SGE is limited to bug fixing only (documentation and tips are phased out).
+- **May 31, 2020 (sunsetting SGE)**:
+  All but 16 nodes will remain in the SGE cluster.
+- **June 31, 2020 (the end)**:
+  SGE has reached its end of life on hpc4research.
 
 ## SSH Key Management
 
