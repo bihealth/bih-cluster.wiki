@@ -81,7 +81,7 @@ med-login1:~$ squeue | egrep -iw 'JOBID|gpu'
 
 ## Bonus #2: Is the GPU running?
 
-To find out how active the GPU nodes actually are, you can connect to the nodes (without allocating a GPU you can do this even if the node is full) and then use `nvidia-sni`.
+To find out how active the GPU nodes actually are, you can connect to the nodes (without allocating a GPU you can do this even if the node is full) and then use `nvidia-smi`.
 
 ```bash
 med-login1:~$ srun --pty --nodelist=med0301 bash
