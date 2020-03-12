@@ -4,7 +4,7 @@ For MDC users, SSH keys are submitted through the MDC PersDB interface (see belo
 PersDB is not maintained by BIH HPC IT but by MDC IT.
 
 :warning:
-The SSH keys are only activated over night.
+The SSH keys are only activated over night (but automatically).
 This is out of our control.
 Contact helpdesk@mdc-berlin.de for more information.
 :warning:
@@ -69,10 +69,6 @@ In case you are not within the MDC network, connect to MDC VMWare view first and
 4. Click Submit
 
 <img src="figures/07_Paste_from_Clipboard.png" width="500px" align="center" />
-
-### Notify us
-
-Please send a message to [hpc-gatekeeper@bihealth.de](mailto:hpc-gatekeeper@bihealth.de) that you uploaded an SSH key, or that you had one before.
 
 ### You're Done
 
