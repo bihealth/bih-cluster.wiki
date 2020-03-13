@@ -122,7 +122,7 @@ Fri Mar  6 11:10:08 2020
 If you see someone blocking the GPU nodes for long time, then first find out who it is.
 You can type `getent passwd USER_NAME` on any cluster node to see the email address (and work phone number if added) of the user.
 Send a friendly email to the other user, most likely they blocked the node accidentally.
-If you cannot resolve the issue (e.g., the user is not reachable) then please contact hpc-helpdes@bihealth.de with your issue.
+If you cannot resolve the issue (e.g., the user is not reachable) then please contact hpc-helpdesk@bihealth.de with your issue.
 
 ## Going On
 
