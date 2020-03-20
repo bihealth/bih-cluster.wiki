@@ -106,7 +106,7 @@ $ sshfs -o follow_symlinks -l <USERNAME>@med-transfer<X>.bihealth.org:/ <MOUNTPO
 * `med-transfer<X>:/` follows the structure `<host>:<directory>`; in our case it refers to the cluster root folder but can be any path available to you on the cluster and gives the folder that will be mounted.
 * `<MOUNTPOINT>` must be an empty but existing and readable directory on your
 local computer
-* __Note:__ you need to have a tunnel open already. 
+* __Note:__ you need to have a tunnel open already. Refer to the [File Transfer to/from the Outside World](Manual-Useful-Tips-File-Transfer-With-Outside) page.
 
 On MacOS, make sure you have both OSXFUSE and SSHFS installed. You can get both from here: https://osxfuse.github.io/ or the most recent version via Homebrew:
 ```
