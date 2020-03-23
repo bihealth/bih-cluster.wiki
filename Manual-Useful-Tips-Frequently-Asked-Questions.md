@@ -27,7 +27,7 @@ Table of Contents
     * [Where should my (Mini)conda install go?](#where-should-my-miniconda-install-go)
     * [I have problems connecting to the GPU node! What's wrong?](#i-have-problems-connecting-to-the-gpu-node-whats-wrong)
     * [How can I access graphical user interfaces (such as for Matlab) on the cluster?](#how-can-i-access-graphical-user-interfaces-such-as-for-matlab-on-the-cluster)
-    * [How can I log into a node outside of the scheduler?](#how-can-i-log-into-a-node-outside-of-the-scheduler?)
+    * [How can I log into a node outside of the scheduler?](#how-can-i-log-into-a-node-outside-of-the-scheduler)
 
 # Frequently Asked Questions
 
