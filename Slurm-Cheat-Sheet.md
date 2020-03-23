@@ -83,3 +83,33 @@ $ sinfo -o "%20N  %10c  %10m  %25f  %10G "
 ```bash
 $ sinfo -o "%N %G"
 ```
+
+**listing job details
+```
+$ # scontrol show job 225
+JobId=225 JobName=bash
+   UserId=XXX(135001) GroupId=XXX(30069) MCS_label=N/A
+   Priority=4294901580 Nice=0 Account=(null) QOS=normal
+   JobState=FAILED Reason=NonZeroExitCode Dependency=(null)
+   Requeue=1 Restarts=0 BatchFlag=0 Reboot=0 ExitCode=130:0
+   RunTime=00:16:27 TimeLimit=14-00:00:00 TimeMin=N/A
+   SubmitTime=2020-03-23T11:34:26 EligibleTime=2020-03-23T11:34:26
+   AccrueTime=Unknown
+   StartTime=2020-03-23T11:34:26 EndTime=2020-03-23T11:50:53 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2020-03-23T11:34:26
+   Partition=gpu AllocNode:Sid=med-login1:1918
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=med0301
+   BatchHost=med0301
+   NumNodes=1 NumCPUs=2 NumTasks=0 CPUs/Task=1 ReqB:S:C:T=0:0:*:*
+   TRES=cpu=2,node=1,billing=2
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=1 MinMemoryNode=0 MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null)
+   Command=bash
+   WorkDir=XXX
+   Power=
+   TresPerNode=gpu:tesla:4
+   MailUser=(null) MailType=NONE
+```
