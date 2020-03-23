@@ -3,40 +3,38 @@
 ## Prequisites
 
 You have to register with [hpc-gatekeeper@bihealth.de](mailto:hpc-gatekeeper@bihealth.de) for requesting access.
-Register on [User Self Organisation High-Memory Nodes](User-Self-Organisation-High-Memory-Nodes) after registering with hpc-gatekeeper.
 
-Afterwards, you can connect to the High-Memory using the `highmem` SGE project (see below).
+Afterwards, you can connect to the High-Memory using the `highmem` SLURM partition (see below).
 
 ## How-To
 
 In the cluster there are four High-memory used which can be used:
 
 ```
-[jcichy_m@med-login2 ~]$ qconf -shgrp "@highmem"
-group_name @highmem
-hostlist med0401 med0402 med0403 med0404
+med-login1:~$ sinfo -p highmem
+PARTITION AVAIL  TIMELIMIT  NODES  STATE NODELIST 
+highmem      up 14-00:00:0      3   idle med040[1-4] 
 ```
 
 To connect to one of them, use the below command from login node:
 ```
-[jcichy_m@med-login2 ~]$ qrsh -P highmem  -now no
-[jcichy_m@med0403 ~]$
+med-login1:~$ srun --pty -p highmem bash -i
+med0401:~$
 ```
 You can also pick one of the hostnames:
 
 ```
-# qrsh -P highmem -l hostname=med0401 -now no
-[jcichy_m@med0401 ~]#
-
+med-login1:~$ srun --nodelist=med0403 --pty -p highmem bash -i
+med0403:~$
 ```
 
 After successfull login, you can see that you are in "highmem" queue:
 
 ```
-# qstat -u jcichy_m
-job-ID  prior   name       user         state submit/start at     queue                          slots ja-task-ID
------------------------------------------------------------------------------------------------------------------
-4908835 0.50000 QRLOGIN    jcichy_m     r     02/21/2018 10:55:30 highmem.q@med0401                  1
+med0403:~$ squeue
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON) 
+[...]
+               270   highmem     bash holtgrem  R       1:25      1 med0403 
 
 ```
 ## Going On
