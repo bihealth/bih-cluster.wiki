@@ -27,6 +27,7 @@ Table of Contents
     * [Where should my (Mini)conda install go?](#where-should-my-miniconda-install-go)
     * [I have problems connecting to the GPU node! What's wrong?](#i-have-problems-connecting-to-the-gpu-node-whats-wrong)
     * [How can I access graphical user interfaces (such as for Matlab) on the cluster?](#how-can-i-access-graphical-user-interfaces-such-as-for-matlab-on-the-cluster)
+    * [How can I log into a node outside of the scheduler?](#how-can-i-log-into-a-node-outside-of-the-scheduler?)
 
 # Frequently Asked Questions
 
@@ -317,6 +318,18 @@ Also see:
 
 - [Running graphical(X11) applications on Windows](https://gitlab.com/bihealth/bih_cluster/wikis/Manual-Connecting-Connecting-X11-Windows)
 - [Running graphical(X11) applications on Linux](Manual-Connecting-Connecting-X11-Linux)
+
+## How can I log into a node outside of the scheduler?
+
+This is sometimes useful, e.g., for monitoring the CPU/GPU usage of your job interactively.
+
+> :warning: **Do not perform any computation outside of the scheduler as (1) this breaks the purpose of the scheduling system and (2) administration is not aware and might kill you jobs.** :warning: 
+
+The answer is simple, just SSH into this node.
+
+```bash
+med-login1:~$ ssh med0XXX
+```
 
 ## Going On
 
