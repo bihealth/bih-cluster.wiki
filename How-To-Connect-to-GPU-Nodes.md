@@ -85,7 +85,7 @@ To find out how active the GPU nodes actually are, you can connect to the nodes 
 
 ```bash
 med-login1:~$ srun --pty --nodelist=med0301 bash
-med0301:~$ nvidia-sni
+med0301:~$ nvidia-smi
 Fri Mar  6 11:10:08 2020       
 +-----------------------------------------------------------------------------+
 | NVIDIA-SMI 440.33.01    Driver Version: 440.33.01    CUDA Version: 10.2     |
