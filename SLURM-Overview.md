@@ -26,7 +26,7 @@ The migration plan is as follows:
 *Interactive Session and Batch Submission*
 
 ```bash
-med-login1:~$ srun --pty bash
+med-login1:~$ srun --pty bash -i
 med0740:~$ echo "Hello World"
 med0740:~$ exit
 
