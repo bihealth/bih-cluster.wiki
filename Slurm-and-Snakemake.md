@@ -24,3 +24,5 @@ host:~$ conda create -y -n snakemake-slurm snakemake drmaa
 host:~$ conda activate snakemake-slurm
 (snakemake-slurm) host:~$
 ```
+
+TODO: need to setup DRMAA
