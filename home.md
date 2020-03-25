@@ -92,6 +92,8 @@ We then recommend you continue with these tutorials:
   * [Slurm Quickstart](Slurm-Quickstart)
   * [Slurm Rosetta Stone (Slurm vs. SGE)](Slurm-Rosetta-Stone)
   * [Slurm Cheat Sheet](Slurm-Cheat-Sheet)
+  * [Slurm and Job Scripts](Slurm-and-Job-Scripts)
+  * [Slurm and Snakemake](Slurm-and-Snakemake)
 
 ### Software Management
 
