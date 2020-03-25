@@ -6,7 +6,7 @@ These appear as comments to bash scripts.
 These lines are interpreted by `sbatch` in the same way as command line arguments.
 That is, when later submitting the script with `sbatch my-job.sh` you can either have the parameter to the `sbatch` call or in the file.
 
-### The Job Script
+**Creating the Script**
 
 ```bash
 host:example$ cat >my-job.sh <<"EOF"
@@ -30,7 +30,9 @@ date
 EOF
 ```
 
-## Submit, Look at Queue & Result
+Also see the [SLURM Rosetta Stone](Slurm-Rosetta-Stone) for more options.
+
+**Submit, Look at Queue & Result**
 
 ```
 host:example$ sbatch script.sh 
