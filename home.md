@@ -8,7 +8,7 @@ This wiki is created and maintained by [**CUBI**, the Core Unit Bioinformatics o
 **Usage Acknowledgement**
 
 - Acknowledge usage of the cluster in your manuscript as *"Computation has been performed on the HPC for Research cluster of the Berlin Institute of Health"*.
-- Please add your publications using the cluster to [Miscellaneous-Publication-List](this list).
+- Please add your publications using the cluster to [this list](Miscellaneous-Publication-List).
 
 ## :wrench: Maintenance
 
