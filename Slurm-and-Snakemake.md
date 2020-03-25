@@ -13,4 +13,14 @@ We need the `snakemake` package and the `drmaa` Python library for interfacing w
 ```bash
 host:~$ conda create -y -n snakemake-slurm snakemake drmaa
 [...]
-host:~$ conda
+#
+# To activate this environment, use
+#
+#     $ conda activate snakemake-slurm
+#
+# To deactivate an active environment, use
+#
+#     $ conda deactivate
+host:~$ conda activate snakemake-slurm
+(snakemake-slurm) host:~$
+```
