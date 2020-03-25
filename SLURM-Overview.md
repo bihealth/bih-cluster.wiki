@@ -22,6 +22,7 @@ The migration plan is as follows:
 - [Quickstart](Slurm-Quickstart)
 - [Rosetta Stone (SGE vs. Slurm)](Slurm-Rosetta-Stone)
 - [Cheat Sheet](Slurm-Cheat-Sheet)
+- [Slurm in Job Scripts](Slurm-Job-Scripts)
 
 *Interactive Session and Batch Submission*
 
