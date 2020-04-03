@@ -52,13 +52,12 @@ We then recommend you continue with these tutorials:
 * Generating an SSH Key
     * [... with Linux/Mac OS X](Manual-Connecting-Generating-an-SSH-Key-Linux)
     * [... with Windows](Manual-Connecting-Generating-an-SSH-Key-Windows)
-    * [Converting an SSH key from Linux to Windows](Manual-Connecting-Converting-an-SSH-Key-Linux-to-Windows)
     * [Submitting an SSH Key to MDC](Manual-Connecting-Submitting-an-SSH-Key-to-MDC)
     * [Submitting an SSH Key to Charite](Manual-Connecting-Submitting-an-SSH-Key-to-Charite)
 * [Connecting via SSH](Manual-Connecting-Connecting-via-SSH)
     * [... with Linux/Mac OS X](Manual-Connecting-Connecting-via-SSH-Unix)
     * [... with Windows](Manual-Connecting-Connecting-via-SSH-Windows)
-    * [... mount with Windows](Manual-Connecting/Mount-Cluster-from-Windows)
+    * [... mount with Windows](Manual-Connecting-Mount-Cluster-from-Windows)
 * [SSH Client Configuration](Manual-Connecting-SSH-Client-Configuration)
 * [From Login to Compute Node](Manual-Connecting-From-Login-to-Compute-Node)
 * Running graphical applications:

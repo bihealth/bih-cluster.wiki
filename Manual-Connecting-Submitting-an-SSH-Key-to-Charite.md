@@ -19,7 +19,7 @@ Click the "SSH Keys" button.
 
 <img src="figures/zugang_charite_de_menu.png" width="500px" align="center" />
 
-Paste your SSH key (starting with `ssh-rsa`) and ending with the label (usually your email, e.g., `john.doe@charite.de`) into the box (1) and press append (2).
+Paste your SSH key (starting with `ssh-rsa`) and ending with the label (usually your email, e.g., `john.doe@charite.de`) into the box (1) and press append (2). By default, the key can be found in the file `~/.ssh/id_rsa.pub` in Linux. If you generated the key in Windows, please paste the copied key from the text box.
 Repeat as necessary.
 Optionally, go back to the main menu (3) when done.
 

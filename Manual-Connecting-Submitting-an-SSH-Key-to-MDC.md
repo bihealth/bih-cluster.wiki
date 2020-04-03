@@ -63,7 +63,7 @@ In case you are not within the MDC network, connect to MDC VMWare view first and
 
 ### Register SSH key
 
-1. Paste SSH key from `~/.ssh/id_rsa.pub` into the clipboard window. Ensure that the whole file contents is there (should end with your email address)
+1. Paste SSH key from `~/.ssh/id_rsa.pub` into the clipboard window. Ensure that the whole file contents is there (should end with your email address). If you generated the key in Windows, please paste the copied key from the text box.
 2. Left-click the "Inhalt" text box to put the cursor there
 3. Right-click the "Inhalt" text box, make the context menu appear, and click "Einfuegen"
 4. Click Submit
