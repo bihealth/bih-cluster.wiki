@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 ⚠️ Slurm is currently in testing stage only. We are working on improving the documentation. You are very welcome to contribute! ⚠️ 
 
 This page contains assorted Slurm commands and Bash snippets that should be helpful.

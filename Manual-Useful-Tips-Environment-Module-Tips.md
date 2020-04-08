@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Environment Module Tips
 
 This document contains a few tips for helping you using environment modules more effectively.

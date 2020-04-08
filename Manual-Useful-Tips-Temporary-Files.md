@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Temporary Files
 
 Often, it is necessary to use temporary files, i.e., write something out in the  middle of your program, read it in again later, and then discard these files.

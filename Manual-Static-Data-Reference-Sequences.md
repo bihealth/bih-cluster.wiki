@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Cubit Static Data: Reference Sequences
 
 ## NCBI mouse reference genome assemblies

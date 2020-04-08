@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Job Resource Management
 
 This page describes fundamentals for specifying the resource requirements of your job.

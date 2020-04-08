@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Working with Screen
 
 The program `screen` allows you to detach your session from your current login session.

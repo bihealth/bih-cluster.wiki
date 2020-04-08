@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # How-To: Use MATLAB
 
 - :construction: TODO: we also need to finalize installation and then document the compiler version

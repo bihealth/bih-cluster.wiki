@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Submitting an SSH Key to Charite
 
 As of February 2020, SSH key submission **not accepted via email** anymore.

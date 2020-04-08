@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Storage and Volumes: Accessing Snapshots and Backups
 
 By now you have probably read that your home directory has strict quotas in place.

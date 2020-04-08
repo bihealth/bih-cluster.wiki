@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Cubit Static Data: Exon Lists
 
 Here we provide exon lists for some human genome assemblies in

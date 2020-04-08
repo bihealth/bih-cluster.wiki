@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Debugging Connection Problems
 
 When you encounter problems with the login to the cluster although we indicated

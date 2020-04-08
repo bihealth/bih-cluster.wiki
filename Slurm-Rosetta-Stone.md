@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 The following table shows SGE commands and their corresponding Slurm equivalents.
 
 | User Command | SGE | Slurm |

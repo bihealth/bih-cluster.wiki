@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Reverse SSH Tunnels
 
 Generally, outgoing SSH connections are allowed from the cluster.

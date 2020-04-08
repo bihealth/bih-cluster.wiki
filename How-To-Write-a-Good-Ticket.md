@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # How-To: Write a Good Ticket
 
 This page describes how to write a good help request ticket.

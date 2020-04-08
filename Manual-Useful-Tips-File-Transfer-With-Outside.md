@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # File Transfer with the Outside World
 
 This article gives information on file transfer with the outside world.

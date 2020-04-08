@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Cubit Static Data: Exomes and Panels
 
 **These exome panel data are proprietary and downloaded after registration.

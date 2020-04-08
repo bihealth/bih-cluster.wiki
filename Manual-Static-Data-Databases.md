@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Cubit Static Data: Databases
 
 The file formats in the `static_data/db` folder are mostly `.vcf` or `.bed`

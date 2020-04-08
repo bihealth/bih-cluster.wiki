@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 ## MPI (Message Passing Interface) Queues
 
 There is no technical restriction for using the [MPI queues](How-To-Build-Run-OpenMPI-Programs).

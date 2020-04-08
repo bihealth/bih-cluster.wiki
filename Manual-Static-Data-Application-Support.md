@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Cubit Static Data: Application Support
 
 The `static_data/app_support` directory contains all data files that are

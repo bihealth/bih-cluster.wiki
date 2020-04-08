@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Converting an SSH Key from Linux to Windows
 
 ## Pre-Requisites

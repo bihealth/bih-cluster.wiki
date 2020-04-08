@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Project Structure Best Practices
 
 This Wiki page dscribes best pratices for managing your Bioinformatics projects on the file system.

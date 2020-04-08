@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 This page describes how to create SLURM job scripts.
 
 SLURM job scripts look as follows.

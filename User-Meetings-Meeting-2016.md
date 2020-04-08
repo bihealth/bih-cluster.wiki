@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Cluster User Meeting October 2016
 
 * [Agenda](https://gitlab.com/bihealth/bih_cluster/blob/master/Documentation/User_Meetings/2016.10/INTRO_2016-10-19.pdf)

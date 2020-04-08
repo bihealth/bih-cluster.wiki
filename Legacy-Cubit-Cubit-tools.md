@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Cubit Tools - Conda Edition
 
 In this version of cubit, we provide you with a miniconda installation and

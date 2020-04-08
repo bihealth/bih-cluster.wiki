@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # How-To: Configure Snakemake with DRMAA
 
 ## Log into Compute Node

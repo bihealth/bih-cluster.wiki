@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # How-To: Run Illumina Demultiplexing
 
 :construction: Warning, under construction, wear a hard hat :construction_worker: ;) Beta!

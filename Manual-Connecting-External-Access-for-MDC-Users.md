@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 ## External Access for MDC Users
 
 If you are MDC user (and you don't have a Charite  account) and if you want to access the cluster from outside the MDC network, this guide will help you set up everything.

@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 - :construction: TODO: Describe GPU queues
 - :construction: TODO: Describe MPI queues
 

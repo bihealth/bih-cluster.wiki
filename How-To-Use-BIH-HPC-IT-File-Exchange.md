@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # How-To: Use BIH HPC IT File Exchange
 
 BIH HPC IT provides a file exchange server to be used by the BIH Omics facilities and their users.

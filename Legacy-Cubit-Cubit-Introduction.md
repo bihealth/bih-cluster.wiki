@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Cubit Introduction
 
 Welcome to the documentation of the computational resources of the BIH CUBI group.

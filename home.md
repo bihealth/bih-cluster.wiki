@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # BIH Cluster Wiki
 
 This is the BIH Cluster Wiki documenting the usage of the BIH cluster.

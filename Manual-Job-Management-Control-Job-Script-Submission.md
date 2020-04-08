@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Controlling the number of parallel jobs without snakemake
 
 There exist alternatives to snakemake to manage your jobs.

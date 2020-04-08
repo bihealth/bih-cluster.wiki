@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 ## GPU Node Rules
 
 There is no technical restriction for using the GPU nodes.

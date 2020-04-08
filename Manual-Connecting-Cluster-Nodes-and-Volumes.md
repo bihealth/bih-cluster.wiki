@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Cluster Nodes and Volumes
 
 This document gives an overview of the nodes and volumes on the cluster.

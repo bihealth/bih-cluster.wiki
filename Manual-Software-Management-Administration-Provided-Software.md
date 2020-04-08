@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Administration-Provided Software
 
 Some software is provided by HPC Administration based on the criteria that it is:

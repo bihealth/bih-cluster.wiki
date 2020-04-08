@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 > :warning: We are in the process of updating all of our documentation to use SLURM over SGE. However, work is still ongoing. The SLURM pages will (partially) be integrated back into the rest of the documentation :warning: 
 
 ## Prerequisites

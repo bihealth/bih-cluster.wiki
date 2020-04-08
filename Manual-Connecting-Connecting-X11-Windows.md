@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Running graphical(X11) applications on Windows
 
 Please note that running more complex Java applications, such as IGV may be not very effective, because of the connection speed. In most cases you can run them on your local workstation, by mounting them via SSHFS. Mounting  SSHFS on Windows is described here:

@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Writing and Submitting Job Scripts
 
 This document gives a general overview of how to write and submit job scripts.

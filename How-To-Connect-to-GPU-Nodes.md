@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 The cluster has four nodes with four Tesla V100 GPUs each: `med030[1-4]`.
 Three of them (`med0301`, `med0303`, and `med0304`) are already available in Slurm, the remaining one will be added in March 2020.
 

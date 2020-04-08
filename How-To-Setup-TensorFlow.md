@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # How-To: Setup TensorFlow
 
 TensorFlow is a package for deep learning with optional support for GPUs.

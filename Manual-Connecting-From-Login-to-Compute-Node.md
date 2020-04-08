@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # From Login to Compute Node
 
 The login nodes are not to be used for computation but only for connecting to the cluster. For this, you should use the `qrsh` command.

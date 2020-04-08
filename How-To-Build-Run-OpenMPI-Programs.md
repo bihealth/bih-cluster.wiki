@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # How-To: Build and Run OpenMPI Program
 
 This article describes how to build an run an OpenMPI program.

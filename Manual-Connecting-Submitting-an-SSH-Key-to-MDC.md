@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 # Submitting an SSH Key to MDC
 
 For MDC users, SSH keys are submitted through the MDC PersDB interface (see below).

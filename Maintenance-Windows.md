@@ -1,3 +1,6 @@
+**This wiki is deprecated. [Please head over to the new documentation site](https://bihealth.github.io/bih-cluster/)**
+
+
 This page documents the current and known upcoming maintenance windows.
 
 # Next Maintenance Window
